@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Tab Grouper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🗂️ Smart Tab Grouper</h1>
+    </header>
+    
+    <div class="settings">
+      <div class="setting-item">
+        <label class="toggle-label">
+          <input type="checkbox" id="autoGroup" checked>
+          <span class="toggle-slider"></span>
+          <span class="label-text">Auto-group tabs</span>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label class="label-text">Group by:</label>
+        <select id="groupBy">
+          <option value="domain">Domain</option>
+          <option value="heading">Page Heading</option>
+        </select>
+      </div>
+      
+      <div class="setting-item">
+        <label class="toggle-label">
+          <input type="checkbox" id="ignoreNewTab" checked>
+          <span class="toggle-slider"></span>
+          <span class="label-text">Ignore new tab pages</span>
+        </label>
+      </div>
+    </div>
+    
+    <div class="actions">
+      <button id="groupAll" class="btn btn-primary">
+        Group All Tabs
+      </button>
+      <button id="ungroupAll" class="btn btn-secondary">
+        Ungroup All
+      </button>
+    </div>
+    
+    <footer>
+      <p class="status" id="status"></p>
+    </footer>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
